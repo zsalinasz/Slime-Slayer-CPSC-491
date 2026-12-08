@@ -16,13 +16,11 @@
 - [ ] [SCRUM-57](https://cpsc491group2.atlassian.net/browse/SCRUM-57) - CICD CI/CD Evidence and Test Results for Sprint 2 — **Assignee:** Zeus Salinas
 - [ ] [SCRUM-62](https://cpsc491group2.atlassian.net/browse/SCRUM-62) - [inventory]Implement equip/unequip — **Assignee:** Unassigned
 - [ ] [SCRUM-63](https://cpsc491group2.atlassian.net/browse/SCRUM-63) - [inventory]Implement consumable use — **Assignee:** Unassigned
-- [ ] [SCRUM-65](https://cpsc491group2.atlassian.net/browse/SCRUM-65) - [NPCs]Player can talk to NPCs — **Assignee:** Unassigned
 - [ ] [SCRUM-75](https://cpsc491group2.atlassian.net/browse/SCRUM-75) - Create New Start Area For Player — **Assignee:** Zeus Salinas
 - [ ] [SCRUM-76](https://cpsc491group2.atlassian.net/browse/SCRUM-76) - delete — **Assignee:** Unassigned
 - [ ] [SCRUM-80](https://cpsc491group2.atlassian.net/browse/SCRUM-80) - Automated playmode test for Bow Combat — **Assignee:** Moises Munoz
 - [ ] [SCRUM-81](https://cpsc491group2.atlassian.net/browse/SCRUM-81) - Expand automated tests for player data model — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-82](https://cpsc491group2.atlassian.net/browse/SCRUM-82) - Test PlayerDataManager singleton and runtime persistence — **Assignee:** Ossama Mostafa
-- [ ] [SCRUM-84](https://cpsc491group2.atlassian.net/browse/SCRUM-84) - Add automated enemy damage and death tests — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-87](https://cpsc491group2.atlassian.net/browse/SCRUM-87) - Add PlayMode test for enemy destruction and respawn — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-88](https://cpsc491group2.atlassian.net/browse/SCRUM-88) - TESTING |Implement Inventory Foundation Automated Tests — **Assignee:** Zeus Salinas
 - [ ] [SCRUM-91](https://cpsc491group2.atlassian.net/browse/SCRUM-91) - Manual test for Bow combat — **Assignee:** Moises Munoz
@@ -31,7 +29,6 @@
 - [ ] [SCRUM-94](https://cpsc491group2.atlassian.net/browse/SCRUM-94) - Perform functional and exploratory testing of main/in-game menus — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-95](https://cpsc491group2.atlassian.net/browse/SCRUM-95) - TESTING | Implement Snow Scene Play Mode Validation — **Assignee:** Unassigned
 - [ ] [SCRUM-96](https://cpsc491group2.atlassian.net/browse/SCRUM-96) - Add automated tests for enemy AI behaviors I implement — **Assignee:** Ossama Mostafa
-- [ ] [SCRUM-97](https://cpsc491group2.atlassian.net/browse/SCRUM-97) - TESTING | Implement Inventory UI/Logic Tests — **Assignee:** Unassigned
 - [ ] [SCRUM-98](https://cpsc491group2.atlassian.net/browse/SCRUM-98) - TESTING | Validate Town, New Spawn, and Cave — **Assignee:** Unassigned
 - [ ] [SCRUM-99](https://cpsc491group2.atlassian.net/browse/SCRUM-99) - Implement and test player save/load persistence — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-100](https://cpsc491group2.atlassian.net/browse/SCRUM-100) - Maintain CI regression coverage for owned systems — **Assignee:** Ossama Mostafa
@@ -43,7 +40,6 @@
 - [ ] [SCRUM-106](https://cpsc491group2.atlassian.net/browse/SCRUM-106) - Final exploratory and regression testing of owned systems — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-110](https://cpsc491group2.atlassian.net/browse/SCRUM-110) - TESTING | Test Scene Transitions and Persistent Music — **Assignee:** Alec
 - [ ] [SCRUM-111](https://cpsc491group2.atlassian.net/browse/SCRUM-111) - TESTING | Create Save/Load Integration Test Suite — **Assignee:** Alec
-- [ ] [SCRUM-112](https://cpsc491group2.atlassian.net/browse/SCRUM-112) - TESTING | Audio and VFX Functional/Regression Test Matrix — **Assignee:** Alec
 - [ ] [SCRUM-113](https://cpsc491group2.atlassian.net/browse/SCRUM-113) - TESTING | Run Main-Build Smoke, Regression, and Exploratory QA — **Assignee:** Alec
 - [ ] [SCRUM-114](https://cpsc491group2.atlassian.net/browse/SCRUM-114) - TESTING | Establish FPS, Load-Time, and Memory Baseline — **Assignee:** Alec
 - [ ] [SCRUM-115](https://cpsc491group2.atlassian.net/browse/SCRUM-115) - TESTING | Run Gameplay Stress Tests — **Assignee:** Alec
@@ -60,6 +56,7 @@
 - [ ] [SCRUM-151](https://cpsc491group2.atlassian.net/browse/SCRUM-151) - Update player attack animations — **Assignee:** Moises Munoz
 - [ ] [SCRUM-152](https://cpsc491group2.atlassian.net/browse/SCRUM-152) - Update sword swing animation — **Assignee:** Moises Munoz
 - [ ] [SCRUM-153](https://cpsc491group2.atlassian.net/browse/SCRUM-153) - Update spear thrust animation — **Assignee:** Moises Munoz
+- [ ] [SCRUM-159](https://cpsc491group2.atlassian.net/browse/SCRUM-159) - BLOCKER | CI: Unity license secrets missing on fork (blocks SCRUM-97 PR merge) — **Assignee:** Unassigned
 
 ## In Progress
 
@@ -70,6 +67,7 @@
 - [ ] [SCRUM-27](https://cpsc491group2.atlassian.net/browse/SCRUM-27) - Support multiple slime types without duplicating large amounts of code. — **Assignee:** Unassigned
 - [ ] [SCRUM-28](https://cpsc491group2.atlassian.net/browse/SCRUM-28) - More Complex Enemy Behavior — **Assignee:** Unassigned
 - [ ] [SCRUM-59](https://cpsc491group2.atlassian.net/browse/SCRUM-59) - Player can manage inventory — **Assignee:** Unassigned
+- [ ] [SCRUM-65](https://cpsc491group2.atlassian.net/browse/SCRUM-65) - [NPCs]Player can talk to NPCs — **Assignee:** adrianv0206
 - [ ] [SCRUM-66](https://cpsc491group2.atlassian.net/browse/SCRUM-66) - In-game menu — **Assignee:** Unassigned
 - [ ] [SCRUM-68](https://cpsc491group2.atlassian.net/browse/SCRUM-68) - Create In-Game Menu front-end — **Assignee:** Ossama Mostafa
 - [ ] [SCRUM-73](https://cpsc491group2.atlassian.net/browse/SCRUM-73) - Implement Player Information Data Model — **Assignee:** Ossama Mostafa
@@ -77,7 +75,9 @@
 - [ ] [SCRUM-83](https://cpsc491group2.atlassian.net/browse/SCRUM-83) - TESTING | Perform manual Combat Tests to ensure combat feels smooth and responsive — **Assignee:** Moises Munoz
 - [ ] [SCRUM-108](https://cpsc491group2.atlassian.net/browse/SCRUM-108) - TESTING | Automate Unity Integration Smoke Tests — **Assignee:** Alec
 - [ ] [SCRUM-109](https://cpsc491group2.atlassian.net/browse/SCRUM-109) - TESTING | Run Unity Tests and Preserve Results in CI — **Assignee:** Alec
+- [ ] [SCRUM-112](https://cpsc491group2.atlassian.net/browse/SCRUM-112) - TESTING | Audio and VFX Functional/Regression Test Matrix — **Assignee:** Alec
 - [ ] [SCRUM-154](https://cpsc491group2.atlassian.net/browse/SCRUM-154) - Update bow shooting animation — **Assignee:** Moises Munoz
+- [ ] [SCRUM-157](https://cpsc491group2.atlassian.net/browse/SCRUM-157) - Sprint 6 dry run: Inventory demo segment (Chase, Member 2) — **Assignee:** chase hales
 
 ## In Review
 
